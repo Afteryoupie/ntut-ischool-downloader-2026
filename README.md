@@ -1,10 +1,18 @@
 # NTUT iStudy Downloader (北科大數位學園自動化教材下載器) 🎓
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
-[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](codes/package.json)
+[![Release](https://img.shields.io/github/v/release/Afteryoupie/ntut-ischool-downloader-2026?style=flat-square&color=0078D4)](https://github.com/Afteryoupie/ntut-ischool-downloader-2026/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg?style=flat-square)](https://nodejs.org)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg?style=flat-square)](codes/package.json)
 
 專為**國立臺北科技大學 (NTUT)** 學生設計的 [iStudy 數位學園](https://istudy.ntut.edu.tw) 課程講義與線上錄影自動化下載/彙整工具。
+
+> **English Summary (for Search & AI Agents):**
+> Zero-dependency Node.js 20+ CLI downloader for **NTUT (National Taipei University of Technology) iStudy / iSchool**. Connects to your locally logged-in Chrome browser via **Chrome DevTools Protocol (CDP)** to bypass F5 WAF and SSO without storing passwords, batch-downloading course PDFs and exporting lecture recording/external resource links.
+
+## 📦 快速下載（免 Git，解壓即用）
+
+直接前往 **[Releases 最新版本](https://github.com/Afteryoupie/ntut-ischool-downloader-2026/releases/latest)** 下載 **`ntut-ischool-downloader-2026-v1.0.0.zip`**，本工具零第三方套件依賴，只要安裝 Node.js 20+ 即可解壓直接使用！
 
 傳統校園平台因安全防護（如 F5 WAF、動態驗證碼與 Single Sign-On SSO）常導致一般爬蟲失效；本專案採用 **Chrome DevTools Protocol (CDP)** 技術，直接與您本機登入後的真實 Chrome 瀏覽器通訊，達成 **「零帳密洩漏風險、100% 繞過 WAF 檢測、一鍵批量下載課程全部講義與線上錄影」**。
 
